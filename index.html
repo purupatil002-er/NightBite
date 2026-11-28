@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="NightBite Cafe — late-night cravings, freshly prepared and delivered hot.">
+  <title>NightBite Cafe | Late Night Cravings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="live-dot"></span> OPEN LATE • FRESHLY MADE • DELIVERED HOT <span class="announce-fire">✦</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="NightBite home">
+      <span class="brand-mark">N</span>
+      <span class="brand-copy"><strong>NightBite<span>.</span></strong><small>CAFE & CLOUD KITCHEN</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#menu">Menu</a><a href="#why-NightBite">Why NightBite</a><a href="#track">Track order</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="accountBtn" aria-label="Account">♙</button>
+      <button class="cart-button" id="openCart"><span>Cart</span><b id="cartCount">0</b><span class="cart-symbol">＋</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grain"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR NIGHT. YOUR CRAVINGS.</div>
+        <h1>Midnight hunger?<br><em>We bring the</em><br><span>heat.</span></h1>
+        <p>Big flavours. Fresh ingredients. Straight-off-the-grill goodness — made fresh when you order.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Explore the menu <span>↗</span></a>
+          <a class="text-link" href="#why-NightBite">What's cooking? <span>↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="proof-avatars"><i>🍔</i><i>🍕</i><i>🍟</i></div><div><strong>Made fresh, every order</strong><small>Hot food. Happy nights.</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-image-wrap">
+          <img class="hero-food" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=88" alt="Fresh juicy burger with melted cheese">
+          <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div>
+        </div>
+        <div class="hero-sticker"><span>🔥</span><strong>HOT &<br>FRESH</strong><small>MADE TO ORDER</small></div>
+        <div class="hero-caption"><span class="caption-dot"></span> FRESH OFF THE GRILL</div>
+        <div class="floating-chip chip-top">✦ 100% CRAVE-WORTHY</div>
+        <div class="floating-chip chip-bottom">🍟 <span>GOOD MOOD<br>GUARANTEED</span></div>
+      </div>
+      <div class="hero-bottom-line"><span>SCROLL TO EXPLORE</span><span>01 — 04</span></div>
+    </section>
+
+    <section class="marquee" aria-label="NightBite promise"><div class="marquee-track">
+      <span>FRESHLY PREPARED</span><b>✳</b><span>BIG NIGHT ENERGY</span><b>✳</b><span>NO BORING BITES</span><b>✳</b><span>DELIVERED HOT</span><b>✳</b>
+      <span>FRESHLY PREPARED</span><b>✳</b><span>BIG NIGHT ENERGY</span><b>✳</b><span>NO BORING BITES</span><b>✳</b><span>DELIVERED HOT</span><b>✳</b>
+    </div></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> THE GOOD STUFF</div><h2>Choose your <span>craving.</span></h2></div>
+        <p>Made fresh. Packed with flavour.<br>Just the way late nights should be.</p>
+      </div>
+      <div class="menu-tools">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="category-tab active" data-category="All">All items</button>
+          <button class="category-tab" data-category="Burgers">🍔 Burgers</button>
+          <button class="category-tab" data-category="Pizza">🍕 Pizza</button>
+          <button class="category-tab" data-category="Sides">🍟 Sides</button>
+          <button class="category-tab" data-category="Drinks">🥤 Drinks</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="foodSearch" type="search" placeholder="Find your favourite..." aria-label="Search menu"></label>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+      <div class="menu-footnote"><span>✦</span> Everything is prepared fresh after you place your order.</div>
+    </section>
+
+    <section class="heat-section" id="why-NightBite">
+      <div class="heat-image">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Food sizzling on a hot grill" loading="lazy">
+        <div class="heat-image-label"><span class="live-dot"></span> THE KITCHEN IS ON</div>
+      </div>
+      <div class="heat-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> NOT FAST FOOD. FRESH FOOD.</div>
+        <h2>Hear that <span>sizzle?</span><br>That's your order.</h2>
+        <p>We don't let your food sit around waiting. Your favourites are prepared when you order, packed with care and sent your way while they're still hot.</p>
+        <div class="promise-list"><div><b>01</b><span><strong>Made to order</strong><small>Fresh preparation, every single time.</small></span></div><div><b>02</b><span><strong>Packed with care</strong><small>Sealed up and ready for the ride.</small></span></div><div><b>03</b><span><strong>Tracked till your door</strong><small>Know what's happening with your order.</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="track-section" id="track">
+      <div class="track-card">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> NO GUESSING GAMES</div><h2>Your food's journey.<br><span>In real time.</span></h2><p>Already ordered? Enter your NightBite order ID and see what's happening.</p></div>
+        <form class="track-form" id="trackForm"><label for="trackId">YOUR ORDER ID</label><div class="track-input-row"><input id="trackId" placeholder="e.g. NB-AB12CD" required><button class="btn btn-primary" type="submit">Track order ↗</button></div><small>Order updates appear here after your order is placed.</small></form>
+      </div>
+    </section>
+
+    <section class="bottom-cta"><div><span class="eyebrow">THE NIGHT IS YOUNG</span><h2>Don't sleep on<br><span>good food.</span></h2></div><a class="btn btn-dark" href="#menu">Order something good <span>↗</span></a><div class="cta-spark">✳</div></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">N</span><span class="brand-copy"><strong>NightBite<span>.</span></strong><small>CAFE & CLOUD KITCHEN</small></span></a><p>Late-night cravings, handled with heat. © <span id="year"></span> NightBite Cafe.</p><div class="footer-links"><a href="#menu">Menu</a><a href="#track">Track order</a><a href="#" id="whatsappFooter">WhatsApp</a></div></footer>
+
+  <div class="mobile-bottom-nav"><a href="#">⌂<small>Home</small></a><a href="#menu">▦<small>Menu</small></a><button id="mobileCart">＋<small>Cart <b id="mobileCartCount">0</b></small></button><button id="mobileAccount">♙<small>Account</small></button></div>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR GOODIES</span><h3>Your cart <span id="drawerCount">(0)</span></h3></div><button class="close-btn" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart"><span>🍔</span><h4>Your cart is hungry.</h4><p>Add something delicious to get started.</p></div></div>
+    <div class="cart-summary"><div><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><div><span>Delivery fee</span><strong id="deliveryFee">Calculated at checkout</strong></div><button class="btn btn-primary full-btn" id="checkoutBtn" disabled>Continue to checkout <span>→</span></button><small>Taxes and delivery charges are confirmed before placing your order.</small></div>
+  </aside>
+
+  <!-- Checkout modal -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal checkout-modal">
+      <div class="modal-head"><div><span class="eyebrow">ALMOST THERE</span><h3>Let's get it to you.</h3></div><button class="close-btn" data-close="checkoutModal">×</button></div>
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-grid"><label>Full name<input name="name" required placeholder="Your name"></label><label>Phone number<input name="phone" required inputmode="tel" pattern="[0-9+ ]{10,15}" placeholder="10-digit mobile number"></label></div>
+        <label>Delivery address<textarea name="address" required rows="3" placeholder="House / flat, street, area, landmark"></textarea></label>
+        <div class="location-row"><button type="button" class="btn btn-outline" id="getLocation">◎ Use my current location</button><span id="locationStatus">Location not added</span></div>
+        <input type="hidden" name="latitude"><input type="hidden" name="longitude">
+        <label>Payment method</label>
+        <div class="payment-options"><label class="payment-option"><input type="radio" name="payment" value="COD" checked><span>💵 Cash on delivery</span></label><label class="payment-option"><input type="radio" name="payment" value="ONLINE"><span>⚡ Online payment</span></label></div>
+        <div class="checkout-total"><span>Order total (before final delivery fee)</span><strong id="checkoutTotal">₹0</strong></div>
+        <button class="btn btn-primary full-btn" type="submit">Place my order <span>↗</span></button>
+        <small class="secure-note">Demo checkout: connect a secure backend and payment gateway before accepting real orders.</small>
+      </form>
+    </div>
+  </div>
+
+  <!-- Account modal -->
+  <div class="modal-backdrop" id="accountModal"><div class="modal small-modal"><div class="modal-head"><div><span class="eyebrow">WELCOME TO THE NIGHT SHIFT</span><h3>Your NightBite account</h3></div><button class="close-btn" data-close="accountModal">×</button></div><form id="accountForm"><label>Your name<input name="name" placeholder="Enter your name" required></label><label>Mobile number<input name="phone" placeholder="10-digit mobile number" inputmode="tel" required></label><button class="btn btn-primary full-btn" type="submit">Continue <span>→</span></button><small>Demo profile only. OTP authentication is not connected yet.</small></form></div></div>
+
+  <!-- Order success / tracking modal -->
+  <div class="modal-backdrop" id="orderModal"><div class="modal order-modal"><div class="order-success-icon">✓</div><span class="eyebrow">ORDER RECEIVED</span><h3>That's a tasty choice.</h3><p>Your demo order has been created.</p><div class="order-id-box"><small>YOUR ORDER ID</small><strong id="newOrderId">NB-XXXXXX</strong><button id="copyOrderId" type="button">Copy</button></div><div class="order-timeline" id="orderTimeline"></div><div class="order-modal-actions"><button class="btn btn-primary" id="whatsappOrder">Send details on WhatsApp ↗</button><button class="btn btn-outline full-btn" data-close="orderModal">Back to menu</button></div></div></div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
